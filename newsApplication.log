@@ -1,0 +1,19 @@
+2025-10-31 19:40:53 INFO  i.bm.NewsApplication.NewsApplication - Starting NewsApplication using Java 24.0.1 with PID 13792 (F:\NewsApplication\NewsApplication\target\classes started by Bharat in F:\NewsApplication\NewsApplication)
+2025-10-31 19:40:53 INFO  i.bm.NewsApplication.NewsApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-31 19:40:55 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-31 19:40:55 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-10-31 19:40:55 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 25 ms. Found 0 Redis repository interfaces.
+2025-10-31 19:40:56 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2025-10-31 19:40:56 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9090"]
+2025-10-31 19:40:56 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-31 19:40:56 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-31 19:40:57 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-31 19:40:57 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3102 ms
+2025-10-31 19:40:58 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9090"]
+2025-10-31 19:40:58 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2025-10-31 19:40:58 INFO  i.bm.NewsApplication.NewsApplication - Started NewsApplication in 5.947 seconds (process running for 7.107)
+2025-10-31 19:41:41 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-31 19:41:41 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-31 19:41:41 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-10-31 19:43:55 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-31 19:43:55 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
